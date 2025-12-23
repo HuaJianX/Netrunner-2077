@@ -78,7 +78,7 @@ Create a `.env` file:
 
 # NetRunner
 
-Repository: https://github.com/HuaJianX/Netrunner-2077
+Repository: <https://github.com/HuaJianX/Netrunner-2077>
 
 A Python framework for automating common security testing tasks.
 
